@@ -1,72 +1,68 @@
-# Business-Data-Analysis-Box-Plot-Dashboard
-Business data analysis dashboard created using Tableau, featuring box plot, sales, payment, age distribution, and product category insights.
-
-# Business Data Analysis Using Tableau – Box Plot Visualization
+# Monthly Sales Distribution by Department – Box Plot
 
 ## Project Overview
 
-This project presents a business data analysis dashboard created using Tableau Public. The Customer Shopping Dataset was analyzed to understand product pricing, total sales, customer age distribution, payment preferences, and purchasing patterns.
-
-A Box Plot is included to examine the distribution of product prices across different categories.
+This project analyzes the distribution of monthly sales across different departments using Tableau Public. A Box and Whisker Plot is used to compare median sales, variation, quartiles, and outliers between departments.
 
 ## Dataset
 
-* Dataset: Customer Shopping Dataset
-* Source: Kaggle
-* Records: 99,457 transactions
+* Dataset: Statistics Practice Employee Sales Dataset
+* File Format: CSV
+* Total Records: 180 employees
 * Tool Used: Tableau Public
 
-## Dataset Fields
+## Important Fields
 
-* Customer ID
-* Gender
-* Age
-* Category
-* Quantity
-* Price
-* Payment Method
-* Invoice Number
-* Invoice Date
-* Shopping Mall
+* Employee ID
+* Department
+* Monthly Sales K
+* Annual Salary
+* Experience Years
+* Performance Score
+* Satisfaction Score
+* City
 
-## Calculated Field
+## Tableau Steps
 
-Total Sales was calculated using the following formula:
+1. Uploaded the CSV dataset into Tableau Public.
+2. Dragged `Monthly Sales K` into the Rows shelf.
+3. Selected **Analysis** and disabled **Aggregate Measures**.
+4. Selected **Box-and-Whisker Plot** from Show Me.
+5. Dragged `Department` into the Columns shelf.
+6. Created separate Box Plots for every department.
 
-```text
-[Price] * [Quantity]
-```
+## Departments Analyzed
 
-## Dashboard Visualizations
+* Finance
+* HR
+* IT
+* Marketing
+* Operations
+* Sales
 
-1. Box Plot – Price Distribution by Product Category
-2. Bar Chart – Total Sales by Product Category
-3. Pie Chart – Preferred Payment Method
-4. Histogram – Customer Age Distribution
-5. Scatter Plot – Price vs Quantity by Product Category
+## Tableau Public Visualization
 
-## Tableau Public Dashboard
-
-[View the Business Data Analysis Dashboard](https://public.tableau.com/app/profile/akash.akash.t/viz/BusinessDataAnalysisBoxPlotDashboard_17865155835200/BusinessDataAnalysisBoxPlotDashboard)
+[View the Tableau Box Plot](https://public.tableau.com/views/MonthlySalesDistributionbyDepartmentBoxPlot_17866903328910/MonthlySalesDistributionbyDepartmentBoxPlot?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Business Insights
 
-1. Clothing generates the highest total sales of approximately 113.99 million.
-2. Shoes and Technology are the second and third highest revenue-generating product categories.
-3. Technology has the widest and highest price distribution among all product categories.
-4. Cash is the most preferred payment method with 44,447 transactions.
-5. Customer purchases are distributed across a wide age range, indicating demand from multiple age groups.
+1. Finance has the highest median monthly sales of approximately 321K.
+2. Sales has a median monthly sales value of approximately 317K.
+3. Operations also performs strongly, with a median of approximately 313K.
+4. Marketing contains the highest outlier, reaching approximately 913K.
+5. HR has the lowest median monthly sales among the departments, at approximately 279K.
+6. Every department contains high-value outliers, indicating exceptional employee sales performances.
 
 ## Business Recommendations
 
-1. The business should prioritize Clothing, Shoes, and Technology because they generate the highest sales.
-2. Premium marketing campaigns can be created for Technology products due to their higher price range.
-3. Cash and credit-card payment processes should be optimized because they are the most frequently used payment methods.
+1. The sales strategies followed by Finance, Sales, and Operations should be studied and shared with other departments.
+2. High-performing outlier employees should be identified and rewarded.
+3. HR, IT, and Marketing teams should receive targeted sales training and performance support.
 
-## Dashboard Title
+## Final Output
 
-**Business Data Analysis – Price and Sales Distribution Dashboard**
+A set of Box Plots comparing the distribution of Monthly Sales across different Departments.
 
 ## Conclusion
 
-The Tableau dashboard provides a clear understanding of sales performance, pricing patterns, customer demographics, and payment preferences. These findings can support inventory planning, marketing decisions, and product-category strategies.
+The Box Plot clearly shows differences in monthly sales distribution between departments. It helps identify median performance, sales variability, and unusually high-performing employees, supporting better business and employee-performance decisions.
